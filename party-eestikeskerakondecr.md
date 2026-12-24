@@ -10,17 +10,17 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 15.2% | 13.8–16.5% | 13.4–16.9% | 13.1–17.2% | 12.4–17.9% |
+| N/A | [Poll Average](average.html) | 15.4% | 14.0–17.0% | 13.6–17.5% | 13.2–17.9% | 12.6–18.8% |
 | [14–20 December 2026](2026-12-20-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 14.9% | 13.5–16.4% | 13.2–16.9% | 12.8–17.3% | 12.2–18.0% |
 | [7–14 December 2026](2026-12-14-Emor.html) | Emor <br> ERR | 15.3% | 14.2–16.6% | 13.9–16.9% | 13.6–17.2% | 13.0–17.8% |
 | [7–13 December 2026](2026-12-13-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 16.0% | N/A | N/A | N/A | N/A |
-| [3–8 December 2026](2026-12-08-Turu-uuringuteAS.html) | Turu-uuringute AS | 16.0% | N/A | N/A | N/A | N/A |
+| [3–8 December 2026](2026-12-08-Turu-uuringuteAS.html) | Turu-uuringute AS | 16.0% | 14.5–17.6% | 14.1–18.1% | 13.8–18.5% | 13.1–19.2% |
 | [30 November–6 December 2026](2026-12-06-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 14.7% | N/A | N/A | N/A | N/A |
-| [23–29 November 2026](2026-11-29-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 13.9% | N/A | N/A | N/A | N/A |
+| [23–29 November 2026](2026-11-29-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 13.9% | 12.6–15.4% | 12.2–15.8% | 11.9–16.2% | 11.3–16.9% |
 | [16–21 November 2026](2026-11-21-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 15.8% | N/A | N/A | N/A | N/A |
-| [9–18 November 2026](2026-11-18-Emor.html) | Emor <br> ERR | 14.1% | N/A | N/A | N/A | N/A |
+| [9–18 November 2026](2026-11-18-Emor.html) | Emor <br> ERR | 14.1% | 13.0–15.3% | 12.7–15.7% | 12.4–16.0% | 11.9–16.6% |
 | [9–15 November 2026](2026-11-15-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 14.1% | N/A | N/A | N/A | N/A |
-| [5–11 November 2026](2026-11-11-Turu-uuringuteAS.html) | Turu-uuringute AS | 13.1% | N/A | N/A | N/A | N/A |
+| [5–11 November 2026](2026-11-11-Turu-uuringuteAS.html) | Turu-uuringute AS | 13.1% | 11.7–14.7% | 11.4–15.1% | 11.0–15.5% | 10.4–16.3% |
 | [2–8 November 2026](2026-11-08-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 14.3% | N/A | N/A | N/A | N/A |
 | [26 October–1 November 2026](2026-11-01-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 15.1% | N/A | N/A | N/A | N/A |
 | [19–25 October 2026](2026-10-25-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 14.5% | N/A | N/A | N/A | N/A |
@@ -217,15 +217,16 @@ The following table shows the probability mass function per percentage block of 
 | 8.5–9.5% | 0% | 100% |  |
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
-| 11.5–12.5% | 0.6% | 100% |  |
-| 12.5–13.5% | 6% | 99.3% |  |
-| 13.5–14.5% | 22% | 94% |  |
-| 14.5–15.5% | 37% | 72% | Median |
-| 15.5–16.5% | 26% | 36% |  |
-| 16.5–17.5% | 8% | 9% |  |
-| 17.5–18.5% | 1.1% | 1.2% |  |
-| 18.5–19.5% | 0.1% | 0.1% |  |
-| 19.5–20.5% | 0% | 0% |  |
+| 11.5–12.5% | 0.4% | 100% |  |
+| 12.5–13.5% | 4% | 99.5% |  |
+| 13.5–14.5% | 17% | 95% |  |
+| 14.5–15.5% | 32% | 78% | Median |
+| 15.5–16.5% | 29% | 46% |  |
+| 16.5–17.5% | 13% | 17% |  |
+| 17.5–18.5% | 4% | 4% |  |
+| 18.5–19.5% | 0.7% | 0.8% |  |
+| 19.5–20.5% | 0.1% | 0.1% |  |
+| 20.5–21.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -236,17 +237,17 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
+| N/A | [Poll Average](average.html) | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [14–20 December 2026](2026-12-20-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 1 | 1 | 1–2 | 1–2 | 1–2 |
 | [7–14 December 2026](2026-12-14-Emor.html) | Emor <br> ERR | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [7–13 December 2026](2026-12-13-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
-| [3–8 December 2026](2026-12-08-Turu-uuringuteAS.html) | Turu-uuringute AS |  |  |  |  |  |
+| [3–8 December 2026](2026-12-08-Turu-uuringuteAS.html) | Turu-uuringute AS | 2 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [30 November–6 December 2026](2026-12-06-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
-| [23–29 November 2026](2026-11-29-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
+| [23–29 November 2026](2026-11-29-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut | 1 | 1 | 1 | 1 | 1 |
 | [16–21 November 2026](2026-11-21-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
-| [9–18 November 2026](2026-11-18-Emor.html) | Emor <br> ERR |  |  |  |  |  |
+| [9–18 November 2026](2026-11-18-Emor.html) | Emor <br> ERR | 1 | 1 | 1 | 1 | 1 |
 | [9–15 November 2026](2026-11-15-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
-| [5–11 November 2026](2026-11-11-Turu-uuringuteAS.html) | Turu-uuringute AS |  |  |  |  |  |
+| [5–11 November 2026](2026-11-11-Turu-uuringuteAS.html) | Turu-uuringute AS | 1 | 1 | 1 | 1–2 | 1–2 |
 | [2–8 November 2026](2026-11-08-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
 | [26 October–1 November 2026](2026-11-01-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
 | [19–25 October 2026](2026-10-25-Norstat.html) | Norstat <br> MTÜ Ühiskonnauuringute Instituut |  |  |  |  |  |
@@ -434,8 +435,8 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 56% | 100% | Median |
-| 2 | 44% | 44% |  |
+| 1 | 48% | 100% |  |
+| 2 | 52% | 52% | Median |
 | 3 | 0% | 0% |  |
 
 
