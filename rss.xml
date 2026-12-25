@@ -8,7 +8,7 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/estonian_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Thu, 24 Dec 2026 15:40:33 +0100</pubDate>
+    <pubDate>Fri, 25 Dec 2026 10:31:56 +0100</pubDate>
     <item>
       <title>Opinion Poll by Norstat for MTÜ Ühiskonnauuringute Instituut, 14–20 December 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/estonian_ep_polls/2026-12-20-Norstat.html#seats</link>
@@ -76,8 +76,8 @@
       <enclosure url="https://filipvanlaenen.github.io/estonian_ep_polls/2026-12-08-Turu-uuringuteAS-seats.png"
         length="316258"
         type="image/png"/>
-      <pubDate>Thu, 24 Dec 2026 10:07:36 +0100</pubDate>
-      <dc:date>2026-12-24T10:07:36.982394+01:00</dc:date>
+      <pubDate>Fri, 25 Dec 2026 10:31:56 +0100</pubDate>
+      <dc:date>2026-12-25T10:31:56.309894+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Turu-uuringute AS, 3–8 December 2026 – Seat Projections for a Selection of Coalitions</title>
@@ -86,8 +86,8 @@
       <enclosure url="https://filipvanlaenen.github.io/estonian_ep_polls/2026-12-08-Turu-uuringuteAS-coalitions-seats.png"
         length="250412"
         type="image/png"/>
-      <pubDate>Thu, 24 Dec 2026 10:07:36 +0100</pubDate>
-      <dc:date>2026-12-24T10:07:36.982394+01:00</dc:date>
+      <pubDate>Fri, 25 Dec 2026 10:31:56 +0100</pubDate>
+      <dc:date>2026-12-25T10:31:56.309894+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Turu-uuringute AS, 3–8 December 2026 – Voting Intentions</title>
@@ -96,8 +96,8 @@
       <enclosure url="https://filipvanlaenen.github.io/estonian_ep_polls/2026-12-08-Turu-uuringuteAS.png"
         length="399341"
         type="image/png"/>
-      <pubDate>Thu, 24 Dec 2026 10:07:36 +0100</pubDate>
-      <dc:date>2026-12-24T10:07:36.982394+01:00</dc:date>
+      <pubDate>Fri, 25 Dec 2026 10:31:56 +0100</pubDate>
+      <dc:date>2026-12-25T10:31:56.309894+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Norstat for MTÜ Ühiskonnauuringute Instituut, 23–29 November 2026 – Seat Projections for the Parties</title>
@@ -169,6 +169,6 @@
       <pubDate>Thu, 24 Dec 2026 11:03:23 +0100</pubDate>
       <dc:date>2026-12-24T11:03:23.461336+01:00</dc:date>
     </item>
-    <dc:date>2026-12-24T15:40:33.093457+01:00</dc:date>
+    <dc:date>2026-12-25T10:31:56.309894+01:00</dc:date>
   </channel>
 </rss>
